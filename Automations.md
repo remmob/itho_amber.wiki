@@ -2,7 +2,7 @@
 This automation will send a notification to an mobile device that uses the  
 Home Assistant companion app.  
 
-And a persist notification in the notifications side menu.
+And a persist notification in the notifications side menu.  
 ![notifications](images/notifications.png)
 
 ![persist](images/persist.png)   
@@ -15,4 +15,4 @@ Alternatively you can change the title or edit the message accordingly
 If you do not want to use the persist notifications or the notification  
 to the app, just delete that service section from the automation.
 
-![image](images/title.png)  test
+![image](images/title.png)
