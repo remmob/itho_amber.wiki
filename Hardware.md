@@ -5,6 +5,7 @@ drop a line in the [Discusions Hardware](https://github.com/remmob/itho_amber/di
 ### Wired
 * [Waveshare 4-CH RS485 to ETH (b)](https://www.waveshare.com/wiki/4-CH_RS485_TO_POE_ETH_(B))
 * [Waveshare RS485 to ETH (B)](https://www.waveshare.com/rs485-to-eth-b.htm)
+* [Waveshare RS485 to Poe ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))
 * [Moxa MB3170](https://www.moxa.com/en/products/industrial-edge-connectivity/protocol-gateways/modbus-tcp-gateways/mgate-mb3170-mb3270-series)
 <br>Rather expensive, but if you have one lying around. 
 
