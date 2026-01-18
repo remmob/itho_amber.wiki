@@ -4,6 +4,9 @@ Welcome to the Itho Daalderop Amber heatpump Home assistant integrations wiki pa
 ## The [Automations](/remmob/itho_amber/wiki/Automations) page
 The automations provides an overview and explanation of the available automations for the Itho Amber integration. Here you will find step-by-step instructions and examples to help you set up and customize automations according to your needs.
 
+## The [Configuration](/remmob/itho_amber/wiki/Configuration) page.
+This configuration page explains how to install and configure the Itho Amber integration in Home Assistant. You will find step-by-step instructions for adding the integration, and adjusting configuration options to ensure a smooth and reliable operation.
+
 ## The [Dashboards](/remmob/itho_amber) page
 This dashboards page showcases example dashboards and provides guidance on how to visualize and monitor your Itho Amber integration in Home Assistant. Discover tips, templates, and best practices to create an informative and user-friendly dashboard tailored to your needs
 
