@@ -41,7 +41,7 @@ Once the integration is installed, you can configure it to suit your needs. The 
 
 Below is an example of the configuration screen:
 
-![configuration](images/configuration_V_1_3_0.png)
+![configuration](images/configuration.png)
 
 ## Reconfigure settings and adding extra devices
 
