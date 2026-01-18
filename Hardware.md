@@ -10,6 +10,8 @@ drop a line in the [Discusions Hardware](https://github.com/remmob/itho_amber/di
 <br>Rather expensive, but if you have one lying around. 
 
 ### Wired & wireless
-* [Aynefy-EW11](https://www.amazon.nl/Seri%C3%ABle-Ingebouwde-Draadloze-Communicatie-Interface/dp/B09PD5ZD56/ref=sr_1_18)
+* [Aynefy-EW11](https://www.amazon.nl/Seri%C3%ABle-Ingebouwde-Draadloze-Communicatie-Interface/dp/B09PD5ZD56/ref=sr_1_18) <br/>
+<sub><i>Please note: The Aynefy-EW11 has not proven to be the most stable module.</i></sub>
 ### Wireless 
-* [Aynefy-EW11](https://www.amazon.nl/Seri%C3%ABle-Ingebouwde-Draadloze-Communicatie-Interface/dp/B09PD5ZD56/ref=sr_1_18)
+* [Aynefy-EW11](https://www.amazon.nl/Seri%C3%ABle-Ingebouwde-Draadloze-Communicatie-Interface/dp/B09PD5ZD56/ref=sr_1_18)<br/>
+<sub><i>Please note: The Aynefy-EW11 has not proven to be the most stable module.</i></sub>
