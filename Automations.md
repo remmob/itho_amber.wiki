@@ -26,11 +26,11 @@ Go to Settings → Devices → Itho Amber to edit the notification settings.
 ![notification](images/Notifications_v1_3_0.png)
 
 
-- **Send notifications for alarms (P/F/E/S)**: Turns the notification service on or off.
+- **Send notifications for alarms (P/F/E/S)**: Turns the notification service form alarms on or off.
 - **Notify services for alarm notifications**: This is a comma-separated list of the services to use.<br/> <sub><i>e.g. mobile_app_iphone, mobile_app_tablet</i></sub><br/><br/>
-- **Show persistent notifications for alarms**: Turns persistent notifications in the Home Assistant UI on or off.
+- **Show persistent notifications for alarms**: Turns persistent notifications in the Home Assistant side menu on or off.
 - **Title for alarm notifications**: The title used for the alarm notification and persistent notification.
-- **Alarm delay**: Delay before the notification(s) are sent.
+- **Alarm delay**: Delay before the notification(s) are sent and persist notification is showed.
 - **Send notifications for connection errors**: When a connection error occurs, you can send a notification. This turns the notification service on or off.
 - **Notify services for connection errors**: This is a comma-separated list of the services to use.<br/> <sub><i>e.g. mobile_app_iphone, mobile_app_tablet</i></sub><br/><br/>
 - **Title for connection error notifications**: The title used for the connection error notification and persistent notification.
